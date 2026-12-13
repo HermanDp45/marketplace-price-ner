@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.bootstrap/
+.cache/
+artifacts/
+artifacts_*/
+data/
+Данные_для_кандидатов/
+*.zip
+task.md
+run_*.log
+run_*.pid
+/answer.csv
+val_answer.csv
