@@ -32,7 +32,7 @@ rm checkpoint.zip
 Запустить инференс:
 
 ```bash
-.venv/bin/python solution.py --model-dir results/checkpoint --input data/test.csv
+.venv/bin/python solution.py --model-dir results/checkpoint --input test.csv
 ```
 
 На выходе `answer.csv` - ответ для `test.csv`. Так получен файл `results/answer.csv`.
@@ -56,7 +56,7 @@ rm checkpoint.zip
 Ответ на `test.csv`:
 
 ```bash
-.venv/bin/python solution.py --model-dir artifacts_final --input data/test.csv
+.venv/bin/python solution.py --model-dir artifacts_final --input test.csv
 ```
 
 Ожидаемые метрики на валидации: full около 0,894, crossfit около 0,889. Обучение на GPU недетерминировано, числа могут отличаться в третьем знаке. Всё вместе занимает около 30 минут на одной A100 80 ГБ.
