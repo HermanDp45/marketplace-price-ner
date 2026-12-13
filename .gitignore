@@ -13,4 +13,5 @@ task.md
 run_*.log
 run_*.pid
 /answer.csv
+/results/checkpoint/
 val_answer.csv
