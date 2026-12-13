@@ -159,7 +159,7 @@ def price_value(text, vertical):
             raw = raw.replace(" ", "")
         value = float(raw.replace(",", "."))
         suffix = normalized[match.end():]
-        if re.search(r"млн|миллион|лям|лимон", suffix):
+        if re.search(r"млн|мл\.?\s*р|миллион|лям|лимон", suffix):
             value *= 1_000_000
             explicit_unit = True
         elif re.search(r"тыс|тыщ|т\.?\s*р|(?:^|[^а-яa-z])к(?:[^а-яa-z]|$)|\bk\b", suffix):
